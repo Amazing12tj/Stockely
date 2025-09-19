@@ -1,0 +1,121 @@
+.sell-nav-con {
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 20px;
+  align-items: center;
+}
+
+.sellnaviconcon {
+  background-color: #b9d7f2;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sell-nav-icon {
+  font-size: 1.5rem;
+}
+
+.sell-details-con {
+  background-color: white;
+  display: flex;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 978px;
+  border-radius: 10px;
+}
+
+.sell-form {
+  margin: auto;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sell-input {
+  padding: 7px 10px;
+  border-radius: 8px;
+  outline: 1px solid #bcbcbc;
+  border: none;
+  color: black;
+  width: 100%;
+}
+
+.sell-textarea {
+  padding: 7px 10px;
+  border-radius: 8px;
+  outline: 1px solid #bcbcbc;
+  border: none;
+  color: black;
+  min-height: 150px;
+  width: 100%;
+}
+
+.sell-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+  gap: 4px;
+  border-radius: 8px;
+  background-color: #fab005;
+  border-width: 2px 2px 5px 2px;
+  border-style: solid;
+  font-weight: 600;
+  border-color: #0d3960;
+}
+
+.select-photo {
+  background-color: #ddecf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  height: 100px;
+  width: 100px;
+  cursor: pointer;
+}
+
+.select-photo .icon {
+  font-size: 1.3rem;
+  color: #1c7ed6;
+}
+
+.sell-terms-link {
+  text-decoration: none;
+  color: #1c7ed6;
+}
+
+.sell-paym {
+  padding: 30px 20px;
+  border-radius: 10px;
+  border: 2px solid #1c7ed6;
+}
+
+.sell-paym-btn.active {
+  background-color: #1c7ed6;
+  border-radius: 8px;
+  padding: 10px;
+  color: white;
+  border: none;
+}
+
+.sell-paym-btn {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  color: #1c7ed6;
+  border: #1c7ed6 1px solid;
+}
+
+.sell-prod-image {
+  width: 100px;
+  height: 100px;
+}
+
+@media (max-width: 800px) {
+  .sell-form {
+    width: 90%;
+  }
+}

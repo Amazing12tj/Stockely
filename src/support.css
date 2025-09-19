@@ -1,0 +1,294 @@
+.support-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.support-grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.support-chats {
+  background-color: #fbfbfb;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  flex: 1 1 300px;
+  padding: 20px;
+}
+
+.support-container .backIcon {
+  font-size: 1.5rem;
+}
+
+.msgsupport {
+  flex: 1 1 200px;
+  min-height: 200px;
+  justify-self: start;
+}
+
+.msgnocontent {
+  display: flex;
+  padding: 20px;
+  margin: auto;
+  width: 70%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.msgnocontent span {
+  font-size: 1.3rem;
+  width: 80%;
+  display: block;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.support-search {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.support-search-icon {
+  font-size: 1.5rem;
+  position: absolute;
+  left: 10px;
+}
+
+.support-search-input {
+  border-radius: 13px;
+  padding: 15px 20px;
+  padding-left: 35px;
+  width: 100%;
+  background-color: transparent;
+  outline: 1px solid black;
+  border: 1px solid none;
+}
+
+.support-container .supp-status {
+  padding: 15px 20px;
+  color: white;
+  border-radius: 10px;
+  background-color: #dfdfdf;
+  cursor: pointer;
+}
+
+.support-container .supp-status.active {
+  background-color: #1971c1;
+}
+
+.support-chats .support-msgs {
+  background-color: #faf6f6;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.support-container .support-chat {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.support-container .support-chat:hover {
+  cursor: pointer;
+}
+
+.supp-namsg {
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.supp-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.supp-msg-time {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.supp-lasttext {
+  color: #0a0a0a;
+  text-overflow: ellipsis;
+  max-width: 300px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.supp-newmsgdot {
+  background-color: #1c7ed6;
+  width: 12px;
+  height: 12px;
+  border-radius: 12px;
+}
+
+.supp-chat-container {
+  background-color: #fcfcfc;
+}
+
+.supp-top-chat-con {
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.supp-top-con {
+  border-bottom: 1px solid #bcbcbc;
+}
+
+.supp-prod-details {
+  display: flex;
+  padding: 10px;
+  background-color: white;
+  justify-content: space-between;
+  border-top: 1px solid #bcbcbc;
+  align-items: center;
+}
+
+.supp-top-chat-options {
+  display: flex;
+  gap: 20px;
+}
+
+.supp-top-chat-options .cursor-pointer {
+  font-size: 1.3rem;
+}
+
+.supp-chat-messages {
+  height: 434px;
+  width: 695px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+}
+
+.supp-ppic {
+  width: 65px;
+  height: 65px;
+  border-radius: 65px;
+}
+
+.supp-chat-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 40px;
+}
+
+.supp-prod-pic {
+  width: 76px;
+  height: 60px;
+  border-radius: 10px;
+}
+
+.supp-chat-send-input {
+  border-radius: 20px;
+  width: 566px;
+  height: 87px;
+  padding: 10px 20px;
+  border: none;
+  outline: 1px solid #bcbcbc;
+  background-color: #eaeaea;
+}
+
+.supp-chat-send-btn {
+  border: none;
+  width: 40px;
+  vertical-align: middle;
+  height: 40px;
+  background-color: #1971c1;
+  color: white;
+  border-radius: 20px;
+}
+
+.message-buyer,
+.message-seller {
+  width: 50%;
+  min-height: 83px;
+  overflow-wrap: break-word;
+  white-space: normal;
+  padding: 15px;
+}
+
+.message-date {
+  align-self: center;
+}
+
+.message-buyer {
+  background: #b9d7f2;
+  align-self: flex-end;
+  border-radius: 30px 0px 30px 30px;
+}
+
+.message-seller {
+  background: white;
+  align-self: flex-start;
+  border-radius: 30px 30px 30px 0px;
+}
+
+.supp-options-con {
+  position: relative;
+}
+
+.supp-options {
+  background-color: white;
+  position: absolute;
+  top: 30px;
+  width: 210px;
+  z-index: 3;
+  left: -180px;
+  padding: 10px 0px;
+  border-radius: 9px;
+}
+
+.supp-options li {
+  padding: 10px;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.supp-options li:hover {
+  background-color: #eeeeee;
+  transition: 0.5s;
+}
+
+@media (max-width: 800px) {
+  .support-chats {
+    background-color: transparent;
+    border-radius: none;
+  }
+  .msgnocontent {
+    background-color: #fbfbfb;
+    border-radius: 10px;
+  }
+  .msgnocontent,
+  .msgnocontent span {
+    width: 100%;
+  }
+  .supp-chat-messages {
+    height: 100%;
+    width: 100%;
+  }
+  .supp-ppic,
+  .supp-chat-pic,
+  .supp-prod-pic {
+    height: 30px;
+    width: 30px;
+  }
+  .supp-chat-send-input {
+    width: 100%;
+  }
+  .message-buyer,
+  .message-seller {
+    padding: 15px;
+  }
+}

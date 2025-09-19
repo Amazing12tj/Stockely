@@ -1,0 +1,74 @@
+.product-desc-con {
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+
+.product-desc-con h1,
+.product-desc-con h2 {
+  color: #333;
+}
+
+.product-desc-con .list-disc li {
+  margin-bottom: 0.5rem;
+}
+
+.bg-blue-500:hover {
+  background-color: #1d4ed8;
+}
+
+.bg-yellow-500:hover {
+  background-color: #d97706;
+}
+
+.bg-orange-500:hover {
+  background-color: #ea580c;
+}
+
+.prod-supp-msg {
+  border-width: 1px 1px 2px 1px;
+  border-style: solid;
+  color: #1c7ed6;
+  border-color: #1c7ed6;
+}
+
+.prod-supp-input {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  outline: none;
+  gap: 10px;
+  border-radius: 8px;
+  border: 0px 1px 2px 1px;
+  opacity: 0px;
+  border-width: 0px 1px 2px 1px;
+  border-style: solid;
+  border-color: #1c7ed6;
+  box-shadow: 0px 1px 3px 0px #0000004d;
+  box-shadow: 0px 4px 8px 3px #00000026;
+}
+
+.prod-supp-btn {
+  padding: 12px 8px 12px 8px;
+  gap: 4px;
+  border-radius: 8px;
+  border: 2px 2px 5px 2px;
+  opacity: 0px;
+  background: #fab005;
+  border-width: 2px 2px 5px 2px;
+  border-style: solid;
+  border-color: #0d3960;
+}
+
+.prod-1st-container {
+  flex-grow: 1;
+}
+
+.prod-2nd-container {
+  flex-grow: 1;
+}
+
+.prod-seller-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+}
